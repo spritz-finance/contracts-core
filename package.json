@@ -76,7 +76,7 @@
     "@uniswap/v2-core": "^1.0.1",
     "@uniswap/v2-periphery": "^1.1.0-beta.0",
     "@uniswap/v3-periphery": "^1.4.3",
-    "axios": "0.27.0",
+    "axios": "0.36.0",
     "chai": "^4.3.6",
     "commitizen": "^4.2.5",
     "cross-env": "^7.0.3",
